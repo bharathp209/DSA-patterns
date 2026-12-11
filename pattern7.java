@@ -5,25 +5,44 @@ public class pattern7 {
         System.out.println("Enter the no of rows : ");
         int n = scanner.nextInt();
         System.out.println("Pattern1 :-");
-        int spaces = 2*(n-1);
-        for(int i=1;i<=n;i++){
+        int space = 2 * (n-1);
+        for(int i=0;i<n;i++){
             //numbers
             for(int j=1;j<=i;j++){
                 System.out.print(j+" ");
             }
-            //spaces
-            for(int j=1;j<=spaces;j++){
+            //space 
+            for(int j=0;j<space;j++){
                 System.out.print("  ");
-                
             }
             //numbers
             for(int j=i;j>=1;j--){
-                System.out.print(j+" ");;
+                System.out.print(j+" ");
             }
             System.out.println();
-            spaces-=2;
+            space = space - 2;
+
+        }
+
+
+        System.out.println("Pattern2 :-");
+        int space1 = 2 * (n-1);
+        for(int i=0;i<n;i++){
+            //stars
+            for(int j=0;j<i;j++){
+                System.out.print("* ");
+            }
+            //space
+            for(int j=0;j<space1;j++){
+                System.out.print("  ");
+            }
+            //stars
+            for(int j=i;j>=1;j--){
+                System.out.print("* ");
+            }
+            System.out.println();
+            space1 = space1 - 2;
         }
         scanner.close();
     }
-    
 }
