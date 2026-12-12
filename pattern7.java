@@ -46,3 +46,21 @@ public class pattern7 {
         scanner.close();
     }
 }
+/*OUTPUT
+
+Enter the no of rows : 
+5
+Pattern1 :-
+                
+1             1 
+1 2         2 1 
+1 2 3     3 2 1 
+1 2 3 4 4 3 2 1 
+Pattern2 :-
+                
+*             * 
+* *         * * 
+* * *     * * * 
+* * * * * * * * 
+
+*/

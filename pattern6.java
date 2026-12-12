@@ -22,3 +22,16 @@ public class pattern6 {
     }
     
 }
+
+/* OUTPUT
+
+Enter the no of rows : 
+5
+Pattern1 :-
+1 
+0 1 
+1 0 1 
+0 1 0 1 
+1 0 1 0 1 
+
+*/
