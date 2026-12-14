@@ -36,3 +36,23 @@ public class pattern21 {
         scanner.close();
     }
 }
+
+/*OUTPUT
+
+Enter the number of rows : 
+5
+Program to print solid and hollow rhombus patterns :-
+     * * * * * 
+    * * * * * 
+   * * * * * 
+  * * * * * 
+ * * * * * 
+Pattern - 2 :-
+    * * * * * 
+   *       * 
+  *       * 
+ *       * 
+* * * * * 
+
+
+*/

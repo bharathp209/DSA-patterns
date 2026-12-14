@@ -35,3 +35,17 @@ public class pattern16 {
     }
     
 }
+
+/* OUTPUT
+
+
+Enter the no of rows :
+5
+Hollow prymind :-
+    * 
+   * * 
+  *   * 
+ *     * 
+* * * * * 
+
+*/

@@ -42,3 +42,20 @@ public class pattern15 {
     }
     
 }
+/*OUTPUT
+
+Enter the row size: 
+5
+Dimond Pattern:-
+    *    
+   * *   
+  * * *  
+ * * * * 
+* * * * * 
+* * * * * 
+ * * * *  
+  * * *   
+   * *    
+    *     
+
+*/
