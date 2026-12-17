@@ -40,5 +40,4 @@ Enter the number of rows :
   A B C D C B A   
 A B C D E D C B A 
 
-
 */
