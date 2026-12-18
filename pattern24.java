@@ -49,3 +49,21 @@ public class pattern24 {
     }
     
 }
+
+/*OUTPUT
+
+
+Enter the number of rows : 
+5
+Hollow Diamond pattern :-
+    *         
+   * *       
+  *   *     
+ *     *   
+*       * 
+ *     *  
+  *   *   
+   * *    
+    *     
+
+*/
