@@ -42,4 +42,6 @@ Enter the no of rows :
 1 0 1 0 1 0 1 0 1 
 
 
+
+
 */
