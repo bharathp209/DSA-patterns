@@ -57,4 +57,8 @@ Diamond Shape Pattern:-
     * *    
      *     
  
+
+
+
+
 */
