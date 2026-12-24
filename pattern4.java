@@ -3,6 +3,7 @@ public class pattern4 {
     public static void main(String[] args) {
         Scanner scanner = new Scanner(System.in);
         int n ;
+        
         System.out.println("Enter the no of rows : ");
         n = scanner.nextInt();
         System.out.println("Pattern1 :-");
